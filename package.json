@@ -1,0 +1,20 @@
+{
+  "name": "coursework-marketplace",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "migrate:dev": "npx prisma migrate dev --name init",
+    "migrate:test": "DATABASE_URL=postgresql://postgres:postgres@localhost:5432/coursework_test?schema=public npx prisma migrate deploy",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "test": "DATABASE_URL=postgresql://postgres:postgres@localhost:5432/coursework_test?schema=public node --test --test-concurrency=1"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.1.0",
+    "@prisma/client": "6.18.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "prisma": "6.18.0"
+  }
+}

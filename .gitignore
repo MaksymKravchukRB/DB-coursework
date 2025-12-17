@@ -1,0 +1,41 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+debug.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Test / coverage outputs
+coverage/
+.nyc_output/
+
+# Build / cache
+dist/
+tmp/
+.temp/
+.cache/
+
+# Prisma
+# keep schema.prisma and migrations in git; ignore any local sqlite/db files if they ever appear
+prisma/dev.db
+prisma/*.db-journal
+
+# Docker
+docker-data/
